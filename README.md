@@ -1,4 +1,4 @@
-# AI Agent CLI Tool — Assignment 02
+# AI Agent CLI Tool
 
 A conversational CLI agent that reasons through tasks and produces real output files.  
 Powered by **Groq** (free tier, no credit card required).
@@ -11,8 +11,7 @@ CLI Tool/
 ├── agent.py      ← Brain: AI reasoning loop (START/THINK/TOOL/OBSERVE/OUTPUT)
 ├── tools.py      ← Hands: file/directory/command execution
 ├── prompt.py     ← Soul: system prompt (tune here for output quality)
-├── .env          ← Your Groq API key (NOT in version control)
-├── .env.example  ← Template for .env
+├── .env          ← Your Groq API key
 ├── .gitignore    ← Excludes .env, __pycache__, venv, etc.
 └── requirements.txt
 ```
